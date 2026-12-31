@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="tvBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="url(#tvBlue)"/>
+  <rect x="26" y="28" width="68" height="12" rx="6" fill="#FFFFFF"/>
+  <rect x="54" y="28" width="12" height="50" rx="6" fill="#FFFFFF"/>
+  <rect x="28" y="54" width="20" height="9" rx="4.5" fill="#38BDF8"/>
+  <rect x="72" y="54" width="20" height="9" rx="4.5" fill="#93C5FD"/>
+  <circle cx="60" cy="88" r="5.5" fill="#38BDF8"/>
+</svg>

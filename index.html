@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Taivol · Smart multi-platform livestream control. 泰沃尔 · 多平台直播间智能中控。"
+    />
+    <title>Taivol · 泰沃尔</title>
+    <link rel="icon" href="./logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Noto+Sans+SC:wght@400;500;700&family=Sora:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="grid"></div>
+      <div class="stage">
+        <div class="panel panel-1"></div>
+        <div class="panel panel-2"></div>
+        <div class="panel panel-3"></div>
+        <div class="live-dot"></div>
+      </div>
+    </div>
+
+    <header class="top">
+      <button
+        type="button"
+        class="lang-switch"
+        id="langSwitch"
+        aria-label="Switch language"
+      >
+        <span data-lang-label>EN</span>
+      </button>
+    </header>
+
+    <main class="hero">
+      <img class="logo" src="./logo.svg" width="72" height="72" alt="Taivol" />
+      <p class="brand-mark" data-i18n="brandMark">泰沃尔</p>
+      <h1 class="brand">Taivol</h1>
+      <p class="headline" data-i18n="headline">多平台直播间的智能中控</p>
+      <p class="lede" data-i18n="lede">
+        一套助手，协同多平台直播间操作与场控节奏。
+      </p>
+      <div class="actions">
+        <a
+          class="cta"
+          id="manualLink"
+          href="https://my.feishu.cn/wiki/HD12wndKEiqO11ksHjGcw0wK6vg"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span data-i18n="cta">查看产品手册与下载</span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <span>taivol.com</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span data-i18n="foot">智能直播中控助手</span>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
